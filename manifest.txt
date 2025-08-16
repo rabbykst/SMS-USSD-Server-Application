@@ -1,0 +1,13 @@
+Main-Class: com.kolawolebalogun.Main
+Class-Path: lib/amqp-client-4.0.2.jar lib/bson-3.4.2.jar
+ lib/commons-dbcp2-2.1.1.jar lib/commons-logging-1.2.jar
+ lib/commons-pool2-2.4.2.jar lib/gson-2.8.1.jar
+ lib/httpclient-4.5.3.jar lib/httpcore-4.4.6.jar
+ lib/javax.json-1.1.jar lib/javax.json-api-1.1.jar
+ lib/javax.websocket-api-1.1.jar lib/jsmpp-2.3.4.jar
+ lib/json-simple-1.1.jar lib/logback-classic-1.2.3.jar
+ lib/logback-core-1.2.3.jar lib/mongodb-driver-3.4.2.jar
+ lib/mongodb-driver-core-3.4.2.jar
+ lib/mysql-connector-java-5.1.42-bin.jar
+ lib/slf4j-api-1.7.21.jar lib/slf4j-simple-1.7.22.jar
+ lib/tyrus-standalone-client-1.9.jar

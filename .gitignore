@@ -1,0 +1,15 @@
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Build files
+build/
+target/
+
+# Log files
+*.log
+*.tmp
+
+# Custom build files
+sources.txt
